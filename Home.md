@@ -18,7 +18,7 @@
 * 3 Vidyaniketan Hubli 
 * 4 Mahesh pu college Hubli 
  
-# Photo of our college
+# Photo of idol
 
 ![VIRAT KOHLI](https://i2.wp.com/fatninjas.co/wp-content/uploads/2019/04/Virat-18.jpg?fit=2850%2C2850&ssl=1)
 
