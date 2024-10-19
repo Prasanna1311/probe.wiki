@@ -1,7 +1,7 @@
 # INTRODUCTION
 |Sl.no|Student name|Address|
 |-----|-----------|-------|
-|1|Prasanna Mahalingpur|Basava krupa Basava nagar Gokak 591307|
+|1|Prasanna Mahalingpur|Basav krupa Gokak|
 |2|Puttaraj Chakrasali|360/27 Sai Nagar Gadag|
 |3|Sudeep Hemari|no.1 shanti colony Hubli|
 |4|kishore kulkarni|Indra Nagar Hubli|
